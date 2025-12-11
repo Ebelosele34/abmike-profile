@@ -1,0 +1,61 @@
+:root{
+.container{max-width:var(--max-width);margin:0 auto;padding:1rem}
+
+
+/* Hero with background image */
+.hero{min-height:56vh;background-image:url('background.jpeg');background-size:cover;background-position:center;position:relative;color:var(--muted-beige);display:flex;align-items:center}
+.hero-overlay{position:absolute;inset:0;background:var(--bg-overlay)}
+.hero-content{position:relative;display:flex;gap:2rem;align-items:center;padding:2rem}
+.hero-left{flex:0 0 240px}
+.profile-pic{width:240px;height:240px;border-radius:12px;object-fit:cover;border:4px solid rgba(255,255,255,0.08)}
+.hero-right{flex:1;color:var(--muted-beige)}
+.hero h2{margin-top:0}
+.cta-group{display:flex;gap:0.75rem;margin-top:1rem}
+.btn{background:transparent;border:2px solid rgba(255,255,255,0.12);color:var(--muted-beige);padding:0.6rem 0.85rem;border-radius:8px;cursor:pointer}
+.btn:focus{outline:3px solid rgba(43,143,140,0.22)}
+
+
+/* About */
+.about{background:white;color:var(--muted-navy);border-radius:var(--radius);margin-top:-3rem;padding:2rem;box-shadow:0 6px 18px rgba(15,23,42,0.06)}
+.skills{display:flex;gap:1rem;flex-wrap:wrap;padding:0;margin:0;list-style:none}
+.skills li{background:linear-gradient(180deg,#eef2f3,#f8fafb);padding:0.4rem 0.6rem;border-radius:8px;color:var(--muted-navy)}
+
+
+/* Work grid */
+.grid-work{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin-top:1rem}
+.card{background:linear-gradient(180deg,#ffffff,#fbfdff);padding:1rem;border-radius:12px;border:1px solid rgba(15,23,42,0.04)}
+.card h3{margin-top:0}
+.show-btn{margin-top:0.75rem;padding:0.5rem 0.6rem;border-radius:8px;border:1px solid var(--slate);background:transparent;cursor:pointer}
+
+
+/* Media grid */
+.media-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
+.media-grid figure{background:#fff;padding:0.5rem;border-radius:10px;border:1px solid rgba(15,23,42,0.04)}
+.media-grid figcaption{font-weight:600;margin:0.5rem 0}
+
+
+/* Detail panels (hidden by default and displayed inline when revealed) */
+.detail-panel{background:linear-gradient(180deg,#ffffff,#fbfdff);border-left:4px solid var(--soft-teal);padding:1rem;margin-top:1rem;border-radius:8px}
+
+
+/* Publications */
+.publications ul{padding-left:0}
+.publications li{list-style:none;background:#fff;padding:1rem;border-radius:8px;border:1px solid rgba(15,23,42,0.04)}
+.pub-desc{margin:0.25rem 0 0 0;color:var(--slate)}
+
+
+/* Footer */
+.site-footer{padding:1rem 0;margin-top:2rem;color:var(--slate);background:transparent}
+
+
+/* Responsive tweaks */
+@media (max-width:780px){
+.header-inner{flex-direction:row;align-items:center}
+.hero-content{flex-direction:column;align-items:center;text-align:center;padding:1.25rem}
+.hero-left{flex:0 0 auto}
+.main-nav ul{display:none}
+}
+
+
+/* Visually hidden (utility) */
+.visually-hidden{position:absolute!important;height:1px;width:1px;overflow:hidden;clip:rect(1px,1px,1px,1px);white-space:nowrap}
